@@ -1,2 +1,0 @@
-# BluBee.AI
-BluBee.AI
